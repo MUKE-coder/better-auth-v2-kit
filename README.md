@@ -11,7 +11,7 @@ BETTER_AUTH_SECRET='1hXr3WliewYVrf1Cp3u30PLRjyW22nWs'
 BETTER_AUTH_URL='http://localhost:3000'
 
 
-# Connect to Supabase via connection pooling
+# Connect to POSTGRESS DB
 DATABASE_URL=""
 
 
